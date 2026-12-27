@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Cuadros: proyectos y habilidades en consultas y gestión de bases de datos.">
+    <title>Portafolio | Cuadros</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<script>
+        try{var t=localStorage.getItem('theme')}catch(e){}
+        document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    </script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Encabezado y navegación -->
+    <header class="site-header">
+        <nav class="navigation" aria-label="Navegación principal">
+            <a class="brand" href="#inicio">
+                <span class="brand-mark" aria-hidden="true">C</span>
+                Cuadros
+            </a>
+            <div class="navigation-links">
+                <a href="#sobre-mi" data-en="About">Sobre mí</a>
+                <a href="#proyectos" data-en="Projects">Proyectos</a>
+                <a href="#habilidades" data-en="Skills">Habilidades</a>
+                <a href="#contacto" data-en="Contact">Contacto</a>
+            </div>
+    <div class="toggles">
+                    <button type="button" id="lang-toggle" aria-label="Switch to English">EN</button>
+                    <button type="button" id="theme-toggle" aria-label="Modo oscuro" aria-pressed="false">☾</button>
+                </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="contenido">
+        <!-- Portada: #inicio -->
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow" data-en="<span class='eyebrow-dot' aria-hidden='true'></span> PERSONAL PORTFOLIO"><span class="eyebrow-dot" aria-hidden="true"></span> PORTAFOLIO PERSONAL</p>
+                <h1 id="hero-title" data-en="Ideas and data, <span>connected.</span>">Ideas y datos, <span>conectados.</span></h1>
+                <p class="hero-description" data-en="A place to share projects, show what I can do and explore solutions to real problems.">
+                    Un espacio para compartir proyectos, mostrar lo que sé hacer y explorar soluciones a problemas reales.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#proyectos" data-en="View projects <span aria-hidden='true'>↘</span>">Ver proyectos <span aria-hidden="true">↘</span></a>
+                    <a class="button button-secondary" href="#habilidades" data-en="My skills">Mis habilidades</a>
+                </div>
+            </div>
+
+            <!-- Ilustración decorativa de la portada -->
+            <div class="hero-art" aria-hidden="true">
+                <span class="art-sparkle sparkle-one">✳</span>
+                <span class="art-sparkle sparkle-two">✦</span>
+                <div class="art-window">
+                    <div class="window-top">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <p data-en="IDEAS IN PROGRESS">IDEAS EN PROCESO</p>
+                    </div>
+                    <div class="chart-card">
+                        <span class="chart-label" data-en="DATA">DATOS</span>
+                        <div class="chart-bars">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+                        <div class="chart-baseline"></div>
+                    </div>
+                    <div class="art-note" data-en="Curiosity<br>+ creativity">Curiosidad<br>+ creatividad</div>
+                </div>
+                <span class="art-sticker" data-en="Hi!">¡Hola!</span>
+            </div>
+        </section>
+
+        <!-- Sobre mí: #sobre-mi -->
+        <section class="content-section" id="sobre-mi" aria-labelledby="about-title">
+            <div class="section-heading">
+                <p class="eyebrow" data-en="01 / WHO I AM">01 / QUIÉN SOY</p>
+                <h2 id="about-title" data-en="About me">Sobre mí</h2>
+                <p data-en="I am a high school student in the 5th semester of the programming program at CECyT 9 “Juan de Dios Bátiz”, part of Mexico’s National Polytechnic Institute (IPN). I am a web and mobile developer, and I am looking to specialize in data science.">Estudio el bachillerato en el CECyT 9 “Juan de Dios Bátiz” del Instituto Politécnico Nacional (IPN), donde curso el 5.º semestre de la carrera de Programación.</p>
+                <p>Eh ayudado en la resolucion de problematicas simuladas en proyectos escolares periodicos con la creacion de un gestor de inventarios para un negocio, asi como mas recientemente una propuesta de solucion y arreglo para lugares de alto trancito en sitios publicos dirigidos para discapacitados, para la resolucion de estos problemas se trabajaron en mayor parte de forma local sin su despliege en la nube, asi como para el segundo se realizo una versión como aplicacion movil en android.</p>
+            </div>
+            <h3 data-en="Languages and databases">Lenguajes y bases de datos</h3>
+            <ul class="project-tags"><li>MySQL</li><li>JavaScript</li><li>Java</li></ul>
+            <h3 data-en="Cloud deployment">Despliegue en la nube</h3>
+            <ul class="project-tags"><li>Render</li><li>Supabase</li></ul>
+        </section>
+
+        <!-- Proyectos: #proyectos -->
+        <section class="content-section" id="proyectos" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow" data-en="02 / WORK">02 / TRABAJO</p>
+                <h2 id="projects-title" data-en="Projects">Proyectos</h2>
+                <p data-en="Practical cases and solutions I will be sharing here.">Casos prácticos y soluciones que iré compartiendo aquí.</p>
+            </div>
+
+            <section class="project-category" aria-labelledby="demo-projects-title">
+                <div class="project-category-heading">
+                    <h3 id="demo-projects-title" data-en="Skill demos">Demostraciones de habilidades</h3>
+                    <p data-en="Work that shows the tools and techniques I use.">Ejercicios para mostrar las herramientas y técnicas que manejo.</p>
+                </div>
+                <article class="project-card" aria-labelledby="data-project-title">
+                    <img class="project-mascot" src="https://cruzcuadrosmartinemiliano.github.io/Manejo_gestion_DB/mascota-sql.svg" alt="">
+                    <div class="project-card-content">
+                        <h4 id="data-project-title">Manejo y Gestión DB</h4>
+                        <p data-en="A website for learning SQL step by step, with 10 topics from the basics to JOINs and grouping. The project is in Spanish.">Sitio para aprender SQL paso a paso, con 10 temas desde lo básico hasta JOIN y agrupaciones.</p>
+                        <ul class="project-tags">
+                            <li>SQL</li>
+                            <li data-en="Table design">Diseño de tablas</li>
+                            <li data-en="Queries">Consultas</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="button button-primary" href="https://cruzcuadrosmartinemiliano.github.io/Manejo_gestion_DB/" target="_blank" rel="noopener noreferrer" data-en="Open web app">Abrir app web</a>
+                            <a class="button button-secondary" href="https://github.com/CruzCuadrosMartinEmiliano/Manejo_gestion_DB.git" target="_blank" rel="noopener noreferrer" data-en="View repository">Ver repositorio</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="project-category" aria-labelledby="real-projects-title">
+                <div class="project-category-heading">
+                    <h3 id="real-projects-title" data-en="Apps for real problems">Resolución de problematicas reales</h3>
+                    <p data-en="Apps I will build to solve real-life needs.">Aplicaciones desarrolladas para resolver problematicas reales</p>
+                </div>
+                <div class="empty-state">
+                    <span class="status-label" data-en="In the works">En preparación</span>
+                    <h3 data-en="Coming soon">Próximamente</h3>
+                    <p data-en="Here I will share my apps and the problems they help solve.">Aquí compartiré mis aplicaciones y las problemáticas que ayudan a resolver.</p>
+                </div>
+            </section>
+        </section>
+
+        <!-- Habilidades y personaje SVG: #habilidades -->
+        <section class="content-section" id="habilidades" aria-labelledby="skills-title">
+            <div class="section-heading">
+                <p class="eyebrow" data-en="03 / FOCUS">03 / ENFOQUE</p>
+                <h2 id="skills-title" data-en="Skills">Habilidades</h2>
+                <p data-en="Areas of work I want to show in this portfolio.">Áreas de trabajo que quiero mostrar en este portafolio.</p>
+            </div>
+            <article class="skill-card">
+                <div class="skill-copy">
+                    <p class="skill-kicker" data-en="DATABASES">BASES DE DATOS</p>
+                    <h3 data-en="Database queries and management">Consultas y gestión de bases de datos</h3>
+                    <p data-en="Creating, editing and querying databases.">Creación, edición y consulta de bases de datos.</p>
+                </div>
+                <img class="skill-mascot" src="assets/database-mascot.svg" alt="" aria-hidden="true">
+            </article>
+        </section>
+
+        <!-- Redes sociales: #contacto -->
+        <section class="content-section contact-section" id="contacto" aria-labelledby="contact-title">
+            <div class="section-heading">
+                <p class="eyebrow" data-en="04 / LET'S CONNECT">04 / CONECTEMOS</p>
+                <h2 id="contact-title" data-en="Contact me">Contáctame</h2>
+                <p data-en="You can find me on social media.">Puedes encontrarme en mis redes sociales.</p>
+            </div>
+            <div class="social-links">
+                <a
+                    class="social-card"
+                    href="https://www.instagram.com/_.Cuadros._/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="social-icon instagram-icon" aria-hidden="true">
+                        <span class="social-icon-initials">IG</span>
+                        <img class="social-logo" src="assets/instagram-icon.svg" alt="">
+                    </span>
+                    <span class="social-details">
+                        <span class="social-name">Instagram</span>
+                        <span class="social-handle">_.Cuadros._</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a
+                    class="social-card"
+                    href="https://github.com/cruzcuadrosmartinemiliano"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="social-icon github-icon" aria-hidden="true">
+                        <span class="social-icon-initials">GH</span>
+                        <img class="social-logo" src="assets/github-icon.svg" alt="">
+                    </span>
+                    <span class="social-details">
+                        <span class="social-name">GitHub</span>
+                        <span class="social-handle">cruzcuadrosmartinemiliano</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a
+                    class="social-card"
+                    href="https://www.linkedin.com/in/cruz-cuadros-martin-e-64ba443b7/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="social-icon linkedin-icon" aria-hidden="true">in</span>
+                    <span class="social-details">
+                        <span class="social-name">LinkedIn</span>
+                        <span class="social-handle">Cruz Cuadros Martin E.</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página: redes sociales y derechos -->
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#inicio">
+            <span class="brand-mark" aria-hidden="true">C</span>
+            Cuadros
+        </a>
+        <nav class="footer-socials" aria-label="Redes sociales">
+            <a
+                href="https://www.instagram.com/_.Cuadros._/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+                <img class="footer-social-logo" src="assets/instagram-icon.svg" alt="" aria-hidden="true">
+            </a>
+            <a
+                href="https://github.com/cruzcuadrosmartinemiliano"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                GitHub
+                <img class="footer-social-logo" src="assets/github-icon.svg" alt="" aria-hidden="true">
+            </a>
+            <a
+                href="https://www.linkedin.com/in/cruz-cuadros-martin-e-64ba443b7/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >Linkedin</a>
+        </nav>
+        <p data-en="© 2026 Cuadros. Made with curiosity.">© 2026 Cuadros. Hecho con curiosidad.</p>
+    </footer>
+</body>
+</html>

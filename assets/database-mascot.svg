@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 768" role="img" aria-labelledby="title description">
+    <title id="title">Personaje de base de datos SQL</title>
+    <desc id="description">Un cilindro de base de datos con ojos grandes, guantes blancos y las letras SQL.</desc>
+    <defs>
+        <linearGradient id="bodyGradient" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset=".48" stop-color="#f8f9ff"/>
+            <stop offset="1" stop-color="#cfd3e5"/>
+        </linearGradient>
+        <linearGradient id="lidGradient" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="1" stop-color="#dfe3f3"/>
+        </linearGradient>
+        <linearGradient id="shoeGradient" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="1" stop-color="#dfe2f2"/>
+        </linearGradient>
+    </defs>
+
+    <g class="mascot-legs" stroke="#09090b" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M407 520c-11 45-31 86-47 119l87 17 42-119M553 533c12 47 29 82 43 112l87-7-47-124" fill="#222228" stroke-width="14"/>
+        <path d="M365 624c-23 11-43 35-48 61-5 25 14 38 47 42l170-2c22-1 35-12 33-29-3-31-23-61-54-70-38-11-106-11-148-2Z" fill="url(#shoeGradient)" stroke-width="12"/>
+        <path d="M316 677c39 25 194 24 244-1 7 28-8 47-31 49l-166 2c-35 0-54-17-47-50Z" fill="#222228" stroke-width="12"/>
+        <path d="M588 626c-24 13-43 37-45 63-2 23 14 36 45 38l168 1c34 0 53-14 47-40-7-31-27-55-56-65-43-15-117-13-159 3Z" fill="url(#shoeGradient)" stroke-width="12"/>
+        <path d="M545 679c38 26 192 28 255 2 8 29-8 47-39 47l-174-1c-29-1-45-17-42-48Z" fill="#222228" stroke-width="12"/>
+    </g>
+
+    <g class="mascot-arms" stroke="#09090b" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M278 306c-46 27-77 54-111 58" fill="none" stroke="#202025" stroke-width="35"/>
+        <path d="M683 309c54 24 94 52 133 94" fill="none" stroke="#202025" stroke-width="35"/>
+        <path d="M186 359c-20 13-49 14-71 3-28-14-42-47-38-78 3-24 20-40 42-48 16-6 34-5 47 1l8-40c5-25 22-38 39-32 19 6 22 25 17 50l-8 37c22-2 40 8 47 26 6 17-2 34-18 46 14 17 10 39-7 54-17 16-40 19-58 10Z" fill="url(#shoeGradient)" stroke-width="12"/>
+        <path d="M126 282c15-10 34-14 52-12 20 2 33 12 33 27 0 15-12 25-32 30 20-4 39 2 42 17 3 14-9 27-29 33 16 1 27 9 27 22 0 14-14 25-33 27" fill="none" stroke="#151519" stroke-width="9"/>
+        <path d="M819 405c13-23 34-37 60-37 28 0 47 17 48 41 1 13-4 26-14 36 19 9 28 26 24 45-4 17-17 28-35 32-2 21-16 37-38 41-24 5-44-6-53-24-19-2-34-14-39-32-6-20 2-38 18-51-8-17-8-35 1-51 8-14 18-20 28-20Z" fill="url(#shoeGradient)" stroke-width="12"/>
+        <path d="M848 423c-9 11-16 21-20 36 11-12 22-17 35-16-12 12-18 25-18 39 10-10 22-15 35-13-7 13-10 28-7 42" fill="none" stroke="#151519" stroke-width="9"/>
+    </g>
+
+    <g class="mascot-body" stroke="#09090b" stroke-linejoin="round">
+        <path d="M244 151c0-31 107-57 239-57s239 26 239 57v361c0 34-107 61-239 61s-239-27-239-61V151Z" fill="url(#bodyGradient)" stroke-width="12"/>
+        <path d="M246 225c0 31 106 56 237 56s237-25 237-56" fill="none" stroke="#5d637a" stroke-width="15"/>
+        <path d="M246 405c0 32 106 57 237 57s237-25 237-57" fill="none" stroke="#5d637a" stroke-width="15"/>
+        <path d="M247 151c0-31 106-57 236-57s236 26 236 57-106 57-236 57-236-26-236-57Z" fill="url(#lidGradient)" stroke-width="12"/>
+        <path d="M271 151c0-21 95-39 212-39s212 18 212 39-95 39-212 39-212-18-212-39Z" fill="#eef0fc" stroke="#a8aec5" stroke-width="5"/>
+    </g>
+
+    <g class="mascot-eyes" stroke="#09090b" stroke-width="12">
+        <g class="mascot-eye mascot-eye-left">
+            <ellipse cx="414" cy="82" rx="76" ry="78" fill="url(#shoeGradient)"/>
+            <ellipse cx="414" cy="82" rx="37" ry="39" fill="#050506" stroke="none"/>
+        </g>
+        <g class="mascot-eye mascot-eye-right">
+            <ellipse cx="584" cy="82" rx="76" ry="78" fill="url(#shoeGradient)"/>
+            <ellipse cx="584" cy="82" rx="37" ry="39" fill="#050506" stroke="none"/>
+        </g>
+    </g>
+
+    <text class="mascot-label" x="482" y="386" fill="#050506" font-family="Arial, Helvetica, sans-serif" font-size="128" font-weight="900" letter-spacing="-8" text-anchor="middle">SQL</text>
+</svg>
